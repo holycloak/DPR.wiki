@@ -158,6 +158,7 @@ seed|int|no|随机数种子
 Name|Type|Must|Description
 ----|----|----|-----------
 sk|string|yes|私钥文件URL
+ck|string|yes|运算密钥URL
 	
 #### Response
 	{
@@ -167,7 +168,27 @@ sk|string|yes|私钥文件URL
 	}
 
 
-### 1.9.生成转换字典（ss: 私钥-私钥）
+### 1.9.生成转换密钥
+
+#### Request
+
+> GET /km/genTK
+
+#### Parameters
+
+Name|Type|Must|Description
+----|----|----|-----------
+seed|int|no|随机数种子
+	
+#### Response
+	{
+	    "isSuccess": true | false,
+	    "log": "",
+	    "result": url // 转换密钥文件URL
+	}
+
+
+### 1.10.生成转换字典（ss: 私钥-私钥）
 
 #### Request
 
@@ -187,7 +208,7 @@ sk_in|string|yes|转入私钥文件URL
 	    "result": url // 转换字典文件URL
 	}
 
-### 1.10.生成转换字典（sp: 私钥-公钥）
+### 1.11.生成转换字典（sp: 私钥-公钥）
 
 #### Request
 
@@ -286,6 +307,7 @@ Name|Type|Must|Description
 ----|----|----|-----------
 cipher|string|yes|源密文字符串base64(byte)
 trandict|string|yes|转换字典SS URL
+dict|string|yes|运算字典 URL
 	
 #### Response
 	{
