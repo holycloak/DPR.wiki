@@ -99,7 +99,6 @@ filename|string|no|文件名
 Name|Type|Must|Description
 ----|----|----|-----------
 sk|string|yes|私钥文件URL
-ck|string|yes|运算密钥URL
 filename|string|no|文件名
 	
 #### Response
