@@ -13,6 +13,7 @@
 
 Name|Type|Must|Description
 ----|----|----|-----------
+seed|int|no|随机数种子
 filename|string|no|文件名
 
 #### Response
@@ -33,6 +34,7 @@ filename|string|no|文件名
 
 Name|Type|Must|Description
 ----|----|----|-----------
+seed|int|no|随机数种子
 hashstr|string|yes|用于身份认证的字符串Hash
 filename|string|no|文件名
 
@@ -76,6 +78,7 @@ filename|string|no|文件名
 
 Name|Type|Must|Description
 ----|----|----|-----------
+seed|int|no|随机数种子
 filename|string|no|文件名
 
 #### Response
