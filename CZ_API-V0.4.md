@@ -1,4 +1,4 @@
-# DPR接口文档 V0.4
+# DPR接口文档 V0.6
 
 ## 1.密钥管理服务 /km
 
@@ -175,6 +175,26 @@ sk|string|yes|私钥文件URL
 	}
 
 
+### 2.3.SM3编码
+
+#### Request
+
+> POST /enc/sm3
+
+#### Parameters
+
+Name|Type|Must|Description
+----|----|----|-----------
+str|string|yes|编码字符串
+	
+#### Response
+	{
+	    "isSuccess": true | false,
+	    "log": "",
+	    "result": hash //  Hash字符串
+	}
+
+
 ## 3.密文运算服务 /opt
 
 ### 3.1.密文转换SS
@@ -219,3 +239,19 @@ dict|string|yes|运算字典URL
 	    "log": "",
 	    "result": true | false // 密文是否相等
 	}
+
+
+## 4.文件获取 /
+
+### 4.1.下载文件
+
+> GET /getFile
+
+#### Parameters
+
+Name|Type|Must|Description
+----|----|----|-----------
+filename|string|yes|文件名
+
+#### Response
+文件内容
